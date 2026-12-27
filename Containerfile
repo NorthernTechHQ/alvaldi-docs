@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM ghcr.io/gohugoio/hugo:v0.172.4@sha256:5d6760b0ab7b8b88b4af9a833301b08e8205a3380b277334dfefb8c769041cf6 AS build
+FROM --platform=$BUILDPLATFORM ghcr.io/gohugoio/hugo:v0.173.2@sha256:0529a63bdeefc210bf91fda7beb9db9a9a98bb385e3453b3e3936b6b33a992e1 AS build
 ARG TARGETPLATFORM
 
 ARG SEARCH_ENGINES_DISABLED
